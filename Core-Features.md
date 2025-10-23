@@ -1,6 +1,6 @@
 # Here are the main core features and lists of items to be developed for the app
 
-1.Users can access a Pomodoro timer with start, pause, and reset controls.
+1. Users can access a Pomodoro timer with start, pause, and reset controls.
 2. Users can customize timer durations (work, short break, long break) to match their preferences.
 3. Users can choose from default clock presets (e.g., “Classic 25/5,” “Deep Focus 50/10”).
 4. Users can join shared focus rooms to synchronize timers in real time.
