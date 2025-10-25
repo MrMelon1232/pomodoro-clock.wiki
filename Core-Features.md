@@ -9,5 +9,7 @@
 7. Users can choose among curated Spotify playlists for focus or relaxation.
 8. Users can view visual progress of their current session (e.g., circular progress indicator).
 9. Users can add a task or short note for the current session to track what they’re focusing on.
-10. Users can save their preferences (theme, timer length, playlist) locally for the next session.
-11. Users can install the app as a PWA with offline support for continuous use without internet access.
+10. Users can edit and assign a pomodoro count to each tasks
+11. Users can view their progress of completed tasks and estimated finish time
+12. Users can save their preferences (theme, timer length, playlist) locally for the next session.
+13. Users can install the app as a PWA with offline support for continuous use without internet access.
